@@ -15,8 +15,8 @@ export const metadata: Metadata = {
     template: "%s | Jornal Hora da Notícia Juruá",
   },
   description:
-    "As últimas notícias do Vale do Juruá, Amazonas. Política, polícia, esporte, cidade e região.",
-  keywords: ["Juruá", "notícias", "Amazonas", "rádio", "jornal"],
+    "As últimas notícias de Rodrigues Alves e região, Acre. Política, polícia, esporte, cidade e região.",
+  keywords: ["Rodrigues Alves", "notícias", "Acre", "rádio", "jornal"],
   openGraph: {
     siteName: "Jornal Hora da Notícia Juruá",
     locale: "pt_BR",

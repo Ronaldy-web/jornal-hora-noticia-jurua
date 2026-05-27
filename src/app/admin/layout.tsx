@@ -12,7 +12,11 @@ export default function AdminLayout({
   return (
     <div className="flex min-h-screen bg-muted">
       <AdminSidebar />
-      <main className="flex-1 overflow-auto">{children}</main>
+      <main className="flex-1 overflow-auto min-w-0">
+        {/* Spacer for mobile fixed top bar */}
+        <div className="h-14 lg:hidden" />
+        {children}
+      </main>
     </div>
   );
 }

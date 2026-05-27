@@ -20,7 +20,7 @@ export default async function EditNewsPage({
   if (!news) notFound();
 
   return (
-    <div className="p-8">
+    <div className="p-4 sm:p-6 lg:p-8">
       <Link
         href="/admin/noticias"
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors mb-6"
@@ -36,7 +36,7 @@ export default async function EditNewsPage({
         </p>
       </div>
 
-      <div className="bg-card border border-border rounded-xl p-6">
+      <div className="bg-card border border-border rounded-xl p-4 sm:p-6">
         <NewsForm news={news} />
       </div>
     </div>

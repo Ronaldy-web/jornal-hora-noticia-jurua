@@ -47,7 +47,7 @@ export function Navbar() {
                 Hora da Notícia
               </div>
               <div className="text-[10px] text-muted-foreground font-medium leading-none">
-                Juruá — AM
+                Rodrigues Alves — AC
               </div>
             </div>
           </Link>

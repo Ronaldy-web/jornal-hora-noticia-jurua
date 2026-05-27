@@ -23,7 +23,7 @@ export function Footer() {
                 <div className="text-[15px] font-black text-white leading-tight">
                   Hora da Notícia
                 </div>
-                <div className="text-[10px] text-white/50 font-medium">Juruá — AM</div>
+                <div className="text-[10px] text-white/50 font-medium">Rodrigues Alves — AC</div>
               </div>
             </div>
             <p className="text-sm text-white/60 leading-relaxed mb-4">
@@ -33,7 +33,7 @@ export function Footer() {
             <div className="flex flex-col gap-2 text-xs text-white/50">
               <span className="flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5" />
-                Juruá, Amazonas — Brasil
+                Rodrigues Alves, Acre — Brasil
               </span>
               <span className="flex items-center gap-1.5">
                 <Phone className="w-3.5 h-3.5" />

@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Nova Notícia" };
 
 export default function NewNewsPage() {
   return (
-    <div className="p-8">
+    <div className="p-4 sm:p-6 lg:p-8">
       <Link
         href="/admin/noticias"
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors mb-6"
@@ -23,7 +23,7 @@ export default function NewNewsPage() {
         </p>
       </div>
 
-      <div className="bg-card border border-border rounded-xl p-6">
+      <div className="bg-card border border-border rounded-xl p-4 sm:p-6">
         <NewsForm />
       </div>
     </div>
